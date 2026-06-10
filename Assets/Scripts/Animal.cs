@@ -45,7 +45,7 @@ public class Animal : MonoBehaviour
     // ABSTRACTION : Movement is now organized in methods (Jump, Move) to ensure a cleaner, readable code.
     protected void Jump()
     {
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        if (Keyboard.current.spaceKey.wasPressedThisFrame && isGrounded)
         {
             animalRb.AddForce(Vector3.up * JumpHeight, ForceMode.Impulse);
         }
@@ -58,8 +58,8 @@ public class Animal : MonoBehaviour
         if (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed) moveInput.y = 1.0f;
         if (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed) moveInput.y = -1.0f;
 
-        if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed) moveInput.x = -1.0f;
-        if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed) moveInput.x = 1.0f;
+        if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed && isGrounded) moveInput.x = -1.0f;
+        if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed && isGrounded) moveInput.x = 1.0f;
 
         Vector3 movement = transform.forward * moveInput.y * MoveSpeed * Time.fixedDeltaTime;
         animalRb.MovePosition(animalRb.position + movement);

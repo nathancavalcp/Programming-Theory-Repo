@@ -657,6 +657,7 @@ GameObject:
   - component: {fileID: 7285408695357175625}
   - component: {fileID: -5576089980879479261}
   - component: {fileID: 6644866159978471038}
+  - component: {fileID: -8865659858625566669}
   m_Layer: 0
   m_Name: Animal_Fox_01
   m_TagString: Untagged
@@ -858,6 +859,18 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &-8865659858625566669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4124880459018505686}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 286cf4882631f744d839ff2f076184b9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Fox
 --- !u!1 &6144901240490296055
 GameObject:
   m_ObjectHideFlags: 0

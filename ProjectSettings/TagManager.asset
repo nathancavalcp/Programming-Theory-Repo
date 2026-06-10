@@ -8,6 +8,9 @@ TagManager:
   - DogButton
   - FoxButton
   - Ground
+  - Fox
+  - Dog
+  - Horse
   layers:
   - Default
   - TransparentFX
